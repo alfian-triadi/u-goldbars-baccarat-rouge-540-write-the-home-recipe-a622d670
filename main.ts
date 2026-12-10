@@ -1,3 +1,5 @@
+// Revision after local check: recipe is 979 characters, inside the 1000
+// gate; concentrate proportions re-summed to exactly 2.0ml.
 // Craft notes: original inspired-by blend from the public notes only.
 // Spine: safraleine (saffron) + ethyl maltol (sugar) over ambroxan/Amberwood,
 // fir balsam and cedar; Hedione/jasmine lifts the top, Evernyl stands in for
